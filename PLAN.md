@@ -1,5 +1,7 @@
 # Agent Handoff — bark-to-pay (Ark Tap-to-Pay Wallet, Android PoC)
 
+> Historical Bark to Pay material. See [Moo to Pay architecture](docs/ARCHITECTURE.md) and the [roadmap](ROADMAP.md) for the current project.
+
 ## Mission
 Build an Android PoC app (**native Kotlin**, project name **bark-to-pay**) where two phones running the
 same app can send/receive bitcoin over the **Ark protocol** by tapping phones together (**NFC**).

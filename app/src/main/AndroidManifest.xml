@@ -16,17 +16,19 @@
         android:required="false" />
 
     <application
-        android:allowBackup="true"
-        android:icon="@android:drawable/sym_def_app_icon"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
-        android:roundIcon="@android:drawable/sym_def_app_icon"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.BarkToPay">
+        android:theme="@style/Theme.MooToPay">
 
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:theme="@style/Theme.BarkToPay">
+            android:theme="@style/Theme.MooToPay">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -34,7 +36,7 @@
         </activity>
 
         <service
-            android:name=".nfc.BarkHceService"
+            android:name=".nfc.MooHceService"
             android:description="@string/hce_service_description"
             android:exported="true"
             android:permission="android.permission.BIND_NFC_SERVICE">

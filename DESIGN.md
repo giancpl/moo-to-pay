@@ -1,5 +1,7 @@
 # bark-to-pay — Design (PoC)
 
+> Historical Bark to Pay material. See [Moo to Pay architecture](docs/ARCHITECTURE.md) and the [roadmap](ROADMAP.md) for the current project.
+
 Basic, usable tap-to-pay over Ark. Technical details live in `PLAN.md`; this file is the UI/UX contract.
 
 ## Locked decisions

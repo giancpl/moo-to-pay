@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Bark to Pay</string>
-    <string name="hce_service_description">Bark to Pay Tap Receive</string>
+    <string name="app_name">Moo to Pay</string>
+    <string name="tagline">Tap. Pay. Moo.</string>
+    <string name="network_description">Signet · Test bitcoin only</string>
+    <string name="hce_service_description">Moo to Pay Tap Receive</string>
     <string name="hce_aid_group_description">NDEF Tag Emulation</string>
 </resources>

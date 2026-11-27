@@ -15,5 +15,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "bark-to-pay"
+rootProject.name = "moo-to-pay"
 include(":app")

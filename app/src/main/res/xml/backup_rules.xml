@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="wallet/" />
+    <exclude domain="sharedpref" path="bark_wallet_secret.xml" />
+    <exclude domain="sharedpref" path="pending_payment.xml" />
+    <exclude domain="sharedpref" path="moo_security_prefs.xml" />
+</full-backup-content>
