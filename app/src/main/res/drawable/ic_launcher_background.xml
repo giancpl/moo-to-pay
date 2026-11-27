@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean BitPolito soft wash background matching blue-soft / gradient-card -->
+    <path android:pathData="M0,0H108V108H0Z" android:fillColor="#EEF1FF" />
+    <path
+        android:pathData="M0,0H108V54H0Z"
+        android:fillAlpha="0.6"
+        android:fillColor="#E3E8FF" />
+</vector>

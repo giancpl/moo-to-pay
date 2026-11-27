@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Reusable centered launcher foreground for 2300x2300 BitPolito brand icons.
+  To switch the app icon, replace `@drawable/ic_bp_wallet` below with any other
+  `@drawable/ic_bp_*` vector (e.g. ic_bp_cow, ic_bp_bitcoin, ic_bp_lightning).
+  The 18dp inset keeps all BitPolito icons centered inside the 66dp adaptive safe zone.
+-->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_bp_wallet"
+    android:inset="18dp" />
